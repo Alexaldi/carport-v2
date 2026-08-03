@@ -1,0 +1,23 @@
+# Environment
+.env
+**/.env
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Go build
+backend/bin/
+backend/tmp/
+backend/*.exe
+backend/coverage.out
+
+# Logs
+*.log
+
+# Editors
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
