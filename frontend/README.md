@@ -1,16 +1,31 @@
-# React + Vite
+# Carport V2 Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Blueprint frontend React JavaScript untuk booking servis dan antrean bengkel. Prototype memakai mock service berbasis `localStorage`; belum terhubung ke backend Go.
 
-Currently, two official plugins are available:
+## Menjalankan aplikasi
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+Buka alamat yang ditampilkan Vite, biasanya `http://localhost:5173`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Verifikasi
 
-## Expanding the ESLint configuration
+```bash
+npm test
+npm run lint
+npm run build
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Akun admin demo
+
+- Email: `admin@carport.id`
+- Password: `carport123`
+
+Data tracking contoh tersedia pada halaman Cek Status. Gunakan tombol **Reset Data Demo** di halaman Pengaturan Admin untuk mengembalikan keadaan awal.
+
+## API asli
+
+Salin `.env.example` menjadi `.env`, lalu sesuaikan `VITE_API_BASE_URL`. Saat REST API Go siap, ganti delegasi mock di `src/api/bookingApi.js` dan `src/api/adminApi.js` dengan pemanggilan `httpClient`.
